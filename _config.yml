@@ -7,11 +7,11 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+title                    : William Pardede
+name                     : William Pardede
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+description              : "Mechanical engineering student at Cornell, passionate about energy infrastructure and system reliability."
 
 # Theme and Style
 theme: jekyll-theme-minimal
